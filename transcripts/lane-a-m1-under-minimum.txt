@@ -1,0 +1,12 @@
+Assistant: How may I help you?
+Assistant: What is your name?
+Visitor: Jamie
+Assistant: Are you looking to buy or sell, Jamie?
+Visitor: buy
+Assistant: Do you have a specific property in mind?
+Visitor: No
+Assistant: Are you looking for a new-build or a resale home?
+Visitor: new-build
+Assistant: What is your budget?
+Visitor: 950k
+Assistant: Sorry, we don't cater to new-build properties under £1 million. Our office number is 020 7946 0100. Goodbye.

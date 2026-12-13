@@ -1,0 +1,14 @@
+Assistant: How may I help you?
+Assistant: What is your name?
+Visitor: Taylor
+Assistant: Are you looking to buy or sell, Taylor?
+Visitor: sell
+Assistant: What is your postcode?
+Visitor: GU1 3AD
+Assistant: Can I have your phone number?
+Visitor: 02079460100
+Assistant: Can I have your email address?
+Visitor: taylor@example.com
+Assistant: Someone will get in touch within 24 hours via phone or email. Is there anything else I can help you with?
+Visitor: No
+Assistant: Thank you for chatting with us. Goodbye.

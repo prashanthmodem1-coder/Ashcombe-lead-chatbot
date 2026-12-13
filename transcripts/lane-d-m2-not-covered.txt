@@ -1,0 +1,8 @@
+Assistant: How may I help you?
+Assistant: What is your name?
+Visitor: Casey
+Assistant: Are you looking to buy or sell, Casey?
+Visitor: sell
+Assistant: What is your postcode?
+Visitor: AB1 2CD
+Assistant: Sorry, we don't cater to the postcode you provided. Our office number is 020 7946 0100. Goodbye.

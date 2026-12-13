@@ -1,0 +1,14 @@
+Assistant: How may I help you?
+Assistant: What is your name?
+Visitor: Robin
+Assistant: Are you looking to buy or sell, Robin?
+Visitor: buy
+Assistant: Do you have a specific property in mind?
+Visitor: No
+Assistant: Are you looking for a new-build or a resale home?
+Visitor: resale
+Assistant: What is your budget? Recorded only — there is no minimum.
+Visitor: 500k
+Assistant: Postcode of your location of interest?
+Visitor: AB1 2CD
+Assistant: Sorry, we don't cater to the postcode you provided. Our office number is 020 7946 0100. Goodbye.

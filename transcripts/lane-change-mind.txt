@@ -1,0 +1,20 @@
+Assistant: How may I help you?
+Assistant: What is your name?
+Visitor: Jordan
+Assistant: Are you looking to buy or sell, Jordan?
+Visitor: buy
+Assistant: Do you have a specific property in mind?
+Visitor: No
+Assistant: Are you looking for a new-build or a resale home?
+Visitor: new-build
+Assistant: What is your budget?
+Visitor: I have changed my mind and want to sell
+Assistant: No problem — we can switch to selling. What is your postcode?
+Visitor: GU24EL
+Assistant: Can I have your phone number?
+Visitor: 02079460100
+Assistant: Can I have your email address?
+Visitor: jordan@example.com
+Assistant: Someone will get in touch within 24 hours via phone or email. Is there anything else I can help you with?
+Visitor: No
+Assistant: Thank you for chatting with us. Goodbye.

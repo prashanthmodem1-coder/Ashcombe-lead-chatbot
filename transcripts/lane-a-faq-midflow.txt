@@ -1,0 +1,28 @@
+Assistant: How may I help you?
+Assistant: What is your name?
+Visitor: Morgan
+Assistant: Are you looking to buy or sell, Morgan?
+Visitor: buy
+Assistant: Do you have a specific property in mind?
+Visitor: No
+Assistant: Are you looking for a new-build or a resale home?
+Visitor: new-build
+Assistant: What is your budget?
+Visitor: When was the company founded?
+Assistant: Ashcombe & Rowe Estates was founded in 2004 by Helen Ashcombe and David Rowe, opening its first branch in Chelsea.
+
+What is your budget?
+Visitor: £1.5m
+Assistant: Postcode of your location of interest?
+Visitor: SW3 3RB
+Assistant: Here are the available matches:
+Apartment 1, Aldermoor Place — 2 bedrooms — £1,330,000
+Apartment 2, Aldermoor Place — 2 bedrooms — £1,230,000
+
+Can I have your phone number?
+Visitor: 02079460100
+Assistant: Can I have your email address?
+Visitor: morgan@example.com
+Assistant: Someone will get in touch within 24 hours via phone or email. Is there anything else I can help you with?
+Visitor: No
+Assistant: Thank you for chatting with us. Goodbye.

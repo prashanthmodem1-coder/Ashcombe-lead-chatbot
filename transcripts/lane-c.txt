@@ -1,0 +1,18 @@
+Assistant: How may I help you?
+Assistant: What is your name?
+Visitor: Chris
+Assistant: Are you looking to buy or sell, Chris?
+Visitor: I want to buy a specific property
+Assistant: Yes. Several of our new-build developments are available off-plan. Reservation fees and deposit terms vary by developer; your negotiator can share the details for a specific development.
+
+Are you looking to buy or sell?
+Visitor: Apartment 1, Aldermoor Place
+Assistant: Type: Apartment; bedrooms: 2; price: £1,330,000.
+
+Can I have your phone number?
+Visitor: 02079460100
+Assistant: Can I have your email address?
+Visitor: chris@example.com
+Assistant: Someone will get in touch within 24 hours via phone or email. Is there anything else I can help you with?
+Visitor: No
+Assistant: Thank you for chatting with us. Goodbye.
